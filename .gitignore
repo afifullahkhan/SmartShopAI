@@ -1,0 +1,3 @@
+# Ignore config and data files
+src/main/resources/application.properties
+target/classes/data/dummy_data.csv
